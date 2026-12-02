@@ -1,0 +1,34 @@
+[package]
+name = "pilotframe-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PilotFrame renderer: the scene graph to pixels on tiny-skia (fills, gradients, images, aligned strokes, shadows, blurs, masks, blend modes, text)"
+
+[lints]
+workspace = true
+
+[dependencies]
+pilotframe-geom = { workspace = true }
+pilotframe-color = { workspace = true }
+pilotframe-doc = { workspace = true }
+pilotframe-format = { workspace = true }
+pilotframe-text = { workspace = true }
+pilotframe-pathops = { workspace = true }
+tiny-skia = { workspace = true }
+craft-image-codecs = { workspace = true }
+craft-gif = { workspace = true }
+image = { workspace = true }
+moxcms = { workspace = true }
+png = { workspace = true }
+crc32fast = { workspace = true }
+log = { workspace = true }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+# `heif`: iPhone and Mac photos (HEIC); desktop only, like the other codecs left out of the browser.
+craft-image-codecs = { workspace = true, features = ["default", "heif"] }
+rayon = "1"
+
+[dev-dependencies]
+# Video fills' tests play clips made by `video::test_clip`.
+pilotframe-format = { workspace = true, features = ["test-support"] }

@@ -1,0 +1,22 @@
+[package]
+name = "pilotframe-vectordrawable"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PilotFrame Android Vector Drawable export (shapes, strokes, gradients, clips and vector masks as a <vector> XML drawable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-vectordrawable.workspace = true
+pilotframe-geom = { workspace = true }
+pilotframe-color = { workspace = true }
+pilotframe-doc = { workspace = true }
+pilotframe-text = { workspace = true }
+pilotframe-render = { workspace = true }
+pilotframe-pathops = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+roxmltree = "0.21"

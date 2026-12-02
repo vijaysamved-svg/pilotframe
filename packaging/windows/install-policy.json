@@ -1,0 +1,156 @@
+{
+  "id": "pilotframe",
+  "name": "PilotFrame",
+  "upgradeCode": "7F8B9827-D065-41B7-A514-2A454B21F484",
+  "sources": [
+    "pilotframe.wxs"
+  ],
+  "icon": "assets/app-icon/pilotframe.ico",
+  "localization": [
+    "pilotframe.en-us.wxl"
+  ],
+  "extensions": [
+    "UI",
+    "Util"
+  ],
+  "payloads": [
+    "NOTICE",
+    "pilotframe-cli.exe",
+    "pilotframe.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Classes\\Pilotframe.Image\\shell\\open\\command",
+      "",
+      "\"[#PilotframeExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.svg\\OpenWithProgids",
+      "Pilotframe.Image",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.png\\OpenWithProgids",
+      "Pilotframe.Image",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.jpg\\OpenWithProgids",
+      "Pilotframe.Image",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.jpeg\\OpenWithProgids",
+      "Pilotframe.Image",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Pilotframe.Sketch\\shell\\open\\command",
+      "",
+      "\"[#PilotframeExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.sketch\\OpenWithProgids",
+      "Pilotframe.Sketch",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Pilotframe.Design\\shell\\open\\command",
+      "",
+      "\"[#PilotframeExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.fig\\OpenWithProgids",
+      "Pilotframe.Design",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.jam\\OpenWithProgids",
+      "Pilotframe.Design",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe",
+      "FriendlyAppName",
+      "PilotFrame"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\shell\\open\\command",
+      "",
+      "\"[#PilotframeExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".pilotframe",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".svg",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".png",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".jpg",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".jpeg",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".sketch",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".fig",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotframe.exe\\SupportedTypes",
+      ".jam",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\pilotframe.exe",
+      "",
+      "[#PilotframeExe]"
+    ],
+    [
+      "-1",
+      "Software\\PilotFrame",
+      "InstallDir",
+      "[INSTALLFOLDER]"
+    ]
+  ],
+  "mode": "dualScope"
+}
