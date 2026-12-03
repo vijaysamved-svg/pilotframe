@@ -180,7 +180,8 @@ fn a_family_the_font_store_has_offers_download_and_asks_before_any_download() {
     u.frame(vec![]);
     assert_eq!(
         listed(&u)["families"],
-        json!([{"family": "PilotFrame Missing Download", "layers": 2, "source": null}, {"family": store, "layers": 1, "source": "Google Fonts"}])
+        // listed alphabetically: the renamed test family ("PilotFrame …") now sorts after the store family
+        json!([{"family": store, "layers": 1, "source": "Google Fonts"}, {"family": "PilotFrame Missing Download", "layers": 2, "source": null}])
     );
     let shown = crate::import_report_tests::shown_texts(u.frame_output(vec![]).shapes);
     assert_eq!(shown.iter().filter(|t| *t == "Download").count(), 1, "only the family the store has: {shown:?}");
