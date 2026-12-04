@@ -57,7 +57,7 @@ fn invite_links_join_instead_of_opening() {
     let a = parse(&args(&["design.pilotframe", "PILOTFRAME://join/?host=h:1&file=f&token=t"]));
     assert_eq!(a.files, args(&["design.pilotframe"]));
     assert_eq!(a.join.as_deref(), Some("PILOTFRAME://join/?host=h:1&file=f&token=t"));
-    assert!(is_invite("pilotframe:join") && !is_invite("pilotframe.svg") && !is_invite("fig") && !is_invite("ü€pilotframe:"));
+    assert!(is_invite("figcraft:join") && !is_invite("pilotframe.svg") && !is_invite("fig") && !is_invite("ü€pilotframe:"));
 }
 
 #[test]
