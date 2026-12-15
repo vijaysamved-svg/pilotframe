@@ -3,6 +3,10 @@
 <h1 align="center">PilotFrame</h1>
 <p align="center"><b>Interface design and prototyping: frames, components, auto layout and prototypes.</b><br>Part of <b>DeskPilot Studio</b>, the one dashboard for every creative and office tool.</p>
 
+<p align="center"><img src="docs/deskpilot/screenshot.png" alt="PilotFrame running on Windows" width="900"></p>
+
+*PilotFrame built from this repository and running on Windows (our own screenshot).*
+
 ## What it is
 
 PilotFrame is one of the engines of **DeskPilot Studio**. In the Studio it backs the **Design (interfaces)** editor: the Studio's
