@@ -15,8 +15,8 @@
          .exe need an .exe icon identifier (ICE50), even when the source is an ICO. -->
     <Icon Id="PilotframeIcon.exe" SourceFile="$(var.IconPath)" />
     <Property Id="ARPPRODUCTICON" Value="PilotframeIcon.exe" />
-    <Property Id="ARPURLINFOABOUT" Value="https://github.com/storytold/figcraft" />
-    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/storytold/figcraft" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/vijaysamved-svg/pilotframe" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/vijaysamved-svg/pilotframe" />
     <Property Id="ARPHELPLINK" Value="https://github.com/storytold" />
 
     <StandardDirectory Id="ProgramFiles6432Folder">

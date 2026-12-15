@@ -27,7 +27,7 @@
 #   -h, --help         this text
 set -euo pipefail
 
-REPO="storytold/pilotframe"
+REPO="vijaysamved-svg/pilotframe"
 CONFIG_DIR=/etc/pilotframe-server
 CONFIG="$CONFIG_DIR/server.toml"
 DATA=/var/lib/pilotframe-server

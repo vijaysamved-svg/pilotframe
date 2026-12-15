@@ -684,7 +684,7 @@ upgrades the binary and restarts the server only when something changed.
 
    ```sh
    ssh root@pilotframe.example.com
-   VERSION=$(curl -fsSL https://api.github.com/repos/storytold/pilotframe/releases/latest | sed -n 's/.*"tag_name": *"v\([^"]*\)".*/\1/p')
+   VERSION=$(curl -fsSL https://api.github.com/repos/vijaysamved-svg/pilotframe/releases/latest | sed -n 's/.*"tag_name": *"v\([^"]*\)".*/\1/p')
    curl -fLO "https://github.com/storytold/figcraft/releases/download/v$VERSION/pilotframe-server-$VERSION-linux-$(uname -m).tar.gz"
    tar -xzf pilotframe-server-*.tar.gz && cd pilotframe-server-*/
    sudo ./install.sh --host pilotframe.example.com --email abuse@example.com --terms https://example.com/pilotframe-terms
@@ -723,7 +723,7 @@ it ([above](#on-a-fresh-ubuntu-server-with-installsh)); these are the steps by h
 release's `SHA256SUMS.txt`:
 
 ```sh
-VERSION=$(curl -fsSL https://api.github.com/repos/storytold/pilotframe/releases/latest | sed -n 's/.*"tag_name": *"v\([^"]*\)".*/\1/p')
+VERSION=$(curl -fsSL https://api.github.com/repos/vijaysamved-svg/pilotframe/releases/latest | sed -n 's/.*"tag_name": *"v\([^"]*\)".*/\1/p')
 NAME="pilotframe-server-$VERSION-linux-$(uname -m)"
 curl -fLO "https://github.com/storytold/figcraft/releases/download/v$VERSION/$NAME.tar.gz"
 curl -fLO "https://github.com/storytold/figcraft/releases/download/v$VERSION/SHA256SUMS.txt"

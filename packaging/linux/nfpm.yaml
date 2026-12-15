@@ -16,7 +16,7 @@ section: graphics
 priority: optional
 maintainer: ${PILOTFRAME_MAINTAINER}
 vendor: Learning Machines LLC
-homepage: https://github.com/storytold/figcraft
+homepage: https://github.com/vijaysamved-svg/pilotframe
 license: MIT OR Apache-2.0
 description: |-
   Open-source, native interface design and prototyping tool.

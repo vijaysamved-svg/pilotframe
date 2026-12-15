@@ -42,10 +42,10 @@
   <launchable type="desktop-id">com.deskpilot.pilotframe.desktop</launchable>
   <icon type="stock">com.deskpilot.pilotframe</icon>
   <!-- Only url types known to appstream 0.15 (Ubuntu 22.04, where CI validates): no vcs-browser. -->
-  <url type="homepage">https://github.com/storytold/figcraft</url>
-  <url type="bugtracker">https://github.com/storytold/figcraft/issues</url>
-  <url type="help">https://github.com/storytold/figcraft</url>
-  <url type="contact">https://github.com/storytold</url>
+  <url type="homepage">https://github.com/vijaysamved-svg/pilotframe</url>
+  <url type="bugtracker">https://github.com/vijaysamved-svg/pilotframe/issues</url>
+  <url type="help">https://github.com/vijaysamved-svg/pilotframe</url>
+  <url type="contact">https://github.com/vijaysamved-svg</url>
   <categories>
     <!-- Freedesktop registered categories only ("Design" isn't one; the .desktop file says X-Design). -->
     <category>Graphics</category>

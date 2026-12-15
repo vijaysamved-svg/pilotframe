@@ -7,7 +7,7 @@ policy [`.github/nightly-signing-policy.json`](../.github/nightly-signing-policy
 for PilotFrame. `producer_workflow_id` is the registered `nightly.yml` workflow id, read with:
 
 ```bash
-gh api repos/storytold/pilotframe/actions/workflows/nightly.yml --jq .id
+gh api repos/vijaysamved-svg/pilotframe/actions/workflows/nightly.yml --jq .id
 ```
 
 The callers pass no platform secrets. The unsigned reusable caller's maximum OIDC/attestation
@@ -72,8 +72,8 @@ there is no separate Linux or macOS caller job and the signer caller has no plat
 
 | Field | Value | Source |
 |---|---|---|
-| `repository_id` | `1412112308` | `gh api repos/storytold/pilotframe --jq .id` |
-| `producer_workflow_id` | `429731005` | `gh api repos/storytold/pilotframe/actions/workflows/nightly.yml` (path `.github/workflows/nightly.yml`, state `active`) |
+| `repository_id` | `1412112308` | `gh api repos/vijaysamved-svg/pilotframe --jq .id` |
+| `producer_workflow_id` | `429731005` | `gh api repos/vijaysamved-svg/pilotframe/actions/workflows/nightly.yml` (path `.github/workflows/nightly.yml`, state `active`) |
 | `producer_tooling_revision`, `signer_tooling_revision`, `producer_workflow_ref` | `be00e5cc…` (craft-common-actions exact-analysis admission, #371 after #370 and #369, following #364) | The callers' pin |
 | `manual_actors` / `automatic_signer_actors` | the five release managers / `[]` | release-managers team (id 19837241) members; equals the producer caller's `manual-actors` |
 | `max_age_seconds`, `max_artifact_bytes` | `86400`, `2147483648` | Go-live checklist |
