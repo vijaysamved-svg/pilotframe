@@ -172,22 +172,14 @@ const LATIN_AMERICA: &[&str] =
 
 /// The [`LANGS`] index for one tag: the exact tag ("pt-BR"), else its base language ("es" for
 /// "es_ES.UTF-8"), else a regional catalog of that language ("pt-BR" for "pt-PT"); Latin American
-/// Spanish ("es-MX") reads es-419. A Chinese tag reads Traditional (zh-Hant) for `Hant`, `TW`, `HK`
-/// or `MO` and Simplified (zh-Hans) otherwise; an explicit `Hans` always reads Simplified. A
-/// language the UI can't draw (CJK on the web without CJK faces built in) doesn't count.
+/// Spanish ("es-MX") reads es-419. A language the UI can't draw (Korean on the web without its
+/// faces built in) doesn't count.
 fn resolve_one(want: &str) -> Option<usize> {
     let tag = want.trim().split(['.', '@']).next().unwrap_or("").replace('_', "-");
     let raw_base = tag.split('-').next().unwrap_or("");
     // Map the obsolete ISO 639-1 tag `iw` (still emitted by older Java/Android locales) to `he`.
     let base = if raw_base.eq_ignore_ascii_case("iw") { "he" } else { raw_base };
     let has = |subtags: &[&str]| tag.split('-').skip(1).any(|t| subtags.iter().any(|s| s.eq_ignore_ascii_case(t)));
-    let zh = |code: &str| {
-        LANGS.iter().position(|l| l.code.eq_ignore_ascii_case(code)).filter(|i| LANGS.get(*i).is_some_and(|l| crate::cjk::can_show(l.code)))
-    };
-    if base.eq_ignore_ascii_case("zh") {
-        let traditional = has(&["Hant"]) || (!has(&["Hans"]) && has(&["TW", "HK", "MO"]));
-        return zh(if traditional { "zh-Hant" } else { "zh-Hans" });
-    }
     let find = |t: &str| LANGS.iter().position(|l| l.code.eq_ignore_ascii_case(t));
     let alias = (base.eq_ignore_ascii_case("es") && has(LATIN_AMERICA)).then(|| find("es-419")).flatten();
     let regional = || LANGS.iter().position(|l| !base.is_empty() && l.code.split('-').next().is_some_and(|b| b.eq_ignore_ascii_case(base)));
