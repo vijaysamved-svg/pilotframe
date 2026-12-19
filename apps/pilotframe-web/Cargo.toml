@@ -21,8 +21,8 @@ pilotframe-collab-net = { workspace = true }
 pilotframe-text = { workspace = true }
 # The host messages (storytold/craft-libs): one contract and one bridge for the web builds.
 # The page command API (storytold/craft-libs#413): the request plumbing behind window.pilotframe.
-craft-web-api = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", version = "0.1.0" }
-craft-web-host = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", version = "0.1.0" }
+craft-web-api = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", version = "0.1.0" }
+craft-web-host = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", version = "0.1.0" }
 base64 = { workspace = true }
 egui = { workspace = true }
 log = { workspace = true }

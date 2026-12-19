@@ -13,10 +13,10 @@ rust-version = "1.95"
 repository = "https://github.com/vijaysamved-svg/pilotframe"
 
 [workspace.dependencies]
-craft-xml = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-svg = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", default-features = false, features = ["tree"] }
-craft-vectordrawable = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-pdf = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-xml = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-svg = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", default-features = false, features = ["tree"] }
+craft-vectordrawable = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-pdf = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # internal
 pilotframe-geom = { path = "crates/geom" }
 pilotframe-color = { path = "crates/color" }
@@ -40,63 +40,63 @@ pilotframe-agent = { path = "crates/agent" }
 
 # Keep every craft-libs crate on one rev.
 # Which paths stored in a document may be followed (craft-libs).
-craft-docpath = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-docpath = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # Who draws the window frame on Linux — the compositor or the app — so every Craft app shows the
 # same native titlebar per desktop (craft-libs). PilotFrame reads the probe result and maps it to its
 # own `TitleBar`; the UI runtime takes its window system from here too.
-craft-window = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-window = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # The control channel's token files and the AI agents link through the DeskPilot Launcher's switch:
 # the connection file the app publishes and the `pilotframe-cli mcp` side that finds the open window
 # (craft-libs; #2740).
-craft-control = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", features = ["agents"] }
+craft-control = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", features = ["agents"] }
 # craft-update: app-specific pretend versions apply to startup and manual checks.
-craft-update = { git = "https://github.com/vijaysamved-svg/pilot-libs", version = "=0.1.0", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", features = ["ui"] }
+craft-update = { git = "https://github.com/vijaysamved-svg/pilot-libs", version = "=0.1.0", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", features = ["ui"] }
 # The suite's font store: exact lookup of a missing font in the pinned Google Fonts and Noto
 # indexes, and checksum-verified installs into the one folder every Craft app reads (craft-libs).
-craft-font-store = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-font-catalog = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-font-store = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-font-catalog = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # The UI runtime PilotFrame's egui UI is hosted by (`crates/ui-egui/src/framework.rs`) and the
 # framework dialogs on it (craft-libs): who the app is to those dialogs, the runtime's key
 # bindings, the theme mode and the interface direction.
-craft-ui = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-host = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-keymap = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-theme = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-i18n = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-ui = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-host = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-keymap = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-theme = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-i18n = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # The macOS app menu whose Quit (⌘Q) asks the app before quitting, like the window's close button
 # (craft-libs; the menu it replaces quits straight through `terminate:` and loses unsaved work).
-craft-menu = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-menu = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # Where the settings live: the suite's folder rules, portable mode included (craft-libs).
-craft-settings = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-settings = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # Nightly profile isolation, launch protocol, and security fence (craft-libs).
-craft-nightly = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-nightly = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 
 # Penpot export container only; JSON values cross this boundary, not shared model types.
-craft-penpot = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-penpot = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 
 # The design-file formats (craft-libs): the .fig container and its kiwi encoding, the mapping of
 # a .fig message onto the REST file JSON, and that JSON's shared helpers.
-craft-sketch = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-zip = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-fig = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-figcraft-format = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-figma-rest = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-jpeg = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-image-codecs = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", default-features = false, features = ["webp"] }
+craft-sketch = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-zip = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-fig = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-figcraft-format = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-figma-rest = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-jpeg = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-image-codecs = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", default-features = false, features = ["webp"] }
 # The size a HEIF photo shows at (after its rotation, mirror and crop), read from the container alone.
-craft-heif = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-heif = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 # Camera raw files (craft-libs): the container decoders, and the shared develop stages that turn
 # sensor data into a picture (demosaic, white balance, colour matrices, tone).
-craft-raw = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-develop = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-color-transform = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-geom = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
-craft-gif = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", features = ["frames"] }
+craft-raw = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-develop = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-color-transform = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-geom = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
+craft-gif = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", features = ["frames"] }
 # Video fills (pilotframe-format's `video`): the MP4 and MOV reader, the H.264 decoder, and the
 # Y'CbCr to RGB conversion its pictures need.
-craft-media = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", default-features = false, features = ["isobmff"] }
-craft-video = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09", features = ["h264-decode"] }
-craft-color = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+craft-media = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", default-features = false, features = ["isobmff"] }
+craft-video = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505", features = ["h264-decode"] }
+craft-color = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
 
 # foundation
 kurbo = { version = "0.13", features = ["serde"] }
@@ -251,4 +251,4 @@ winit = { git = "https://github.com/vijaysamved-svg/winit.git", rev = "0dfcec0eb
 
 # craft-libs' vendored krilla 0.8.2: decoded PNGs are capped at 1 GiB and reserved fallibly, and a
 # panic while drawing unwinds without aborting.
-krilla = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "40fd5ff51bfe1cb3d8ae5f7e2e7defac4147ef09" }
+krilla = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "296f0756f05feb54ef4bfd4ca8ce270f3f213505" }
